@@ -1,0 +1,3 @@
+Welcome to the winternet_social wiki!
+
+To start configuring you will need: a blank file locked.csv,logs.txt,messages.csv,posts.csv,users.csv,profile.csv,restricted.csv,servers.csv(will be needed in future),signed.csv,sudo.csv,subscriptions.csv. You will then need to issue command `pip install dropbox hashlib datetime` You will then stumble into an error. Its perfectly normal, you havent built the html templates for the backend yet nor set up the dropbox keys nor configured a recaptcha(you can comment this part). You will need the following files: (/)index.html(/login)login.html(/signup)signup.html(Backend used)back.html(/dashboard)dashboard.html(/edit_profile)edit_profile.html... To be continued soon.
